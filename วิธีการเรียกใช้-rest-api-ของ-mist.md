@@ -1,6 +1,6 @@
 ตัวอย่างการเรียกใช้งาน  
 
-    https://api.mist.com/api/v1/sites/xxxx_org_id_xxx/maps
+    https://api.mist.com/api/v1/sites/xxxx_site_id_xxx/maps
 
 ผลลัพธ์  
 
