@@ -25,5 +25,5 @@
             ]
     }
 
-ศึกษาเพิ่มเติมได้ [mist api intro](https://www.mist.com/documentation/mist-api-introduction/) [mist api](https://api.mist.com/api/v1/docs/Home)
+ศึกษาเพิ่มเติมได้ [mist api intro](https://www.mist.com/documentation/mist-api-introduction/) และ [mist api](https://api.mist.com/api/v1/docs/Home)
 
